@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f4f1ea;
+  color:#333;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 50px;
+  background:#2d1e17;
+}
+
+.logo{
+  color:#ffcf99;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+  gap:20px;
+}
+
+.nav-links a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+.nav-links a:hover{
+  color:#ffcf99;
+}
+
+.hero{
+  height:85vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url('https://i.pinimg.com/736x/11/9f/9a/119f9a5a89c554c0f3ec5a8ec5a1cc32.jpg');
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+
+.hero h2{
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:1.2rem;
+  margin-bottom:20px;
+}
+
+.hero button{
+  padding:12px 25px;
+  border:none;
+  background:#ffb347;
+  color:black;
+  font-weight:bold;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.hero button:hover{
+  transform:scale(1.05);
+}
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:60px 40px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:white;
+  padding:30px;
+  width:250px;
+  border-radius:10px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  margin-bottom:15px;
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#2d1e17;
+  color:white;
+}
+    </style>
+</head>
+<body>
+     <header>
+    <nav class="navbar">
+      <h1 class="logo">Glow Cafe</h1>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <h2>Fresh Coffee, Calm Vibes ☕</h2>
+      <p>Your daily escape from chaos and unfinished homework.</p>
+      <button>Order Now</button>
+    </section>
+  </header>
+
+  <section class="cards">
+
+    <div class="card">
+      <h3>Espresso</h3>
+      <p>Strong enough to revive your last 2 brain cells.</p>
+    </div>
+
+    <div class="card">
+      <h3>Latte</h3>
+      <p>Smooth, creamy, and emotionally supportive.</p>
+    </div>
+
+    <div class="card">
+      <h3>Mocha</h3>
+      <p>Chocolate + coffee. Humanity accidentally did one thing right.</p>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>© 2026 Glow Cafe</p>
+  </footer>
+</body>
+</html>
